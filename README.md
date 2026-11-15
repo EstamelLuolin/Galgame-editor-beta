@@ -5,7 +5,7 @@ Windows 桌面版 Galgame 多轨可视化编辑器。用时间轴编排台词、
 | 项目 | 内容 |
 | --- | --- |
 | 版本 | 0.1.0 |
-| 构建 | R233 (11-06) |
+| 构建 | R256 (11-06) |
 | 系统 | Windows |
 | 版权 | LUCA LAB |
 | 许可 | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
