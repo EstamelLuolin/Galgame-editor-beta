@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="20" role="img" aria-label="version: R327">
+  <title>version: R327</title>
+  <linearGradient id="vsShine" x2="0" y2="100%">
+    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <clipPath id="vsClip"><rect width="96" height="20" rx="3" fill="#fff"/></clipPath>
+  <g clip-path="url(#vsClip)">
+    <rect width="52" height="20" fill="#555"/>
+    <rect x="52" width="44" height="20" fill="#fe7d37"/>
+    <rect width="96" height="20" fill="url(#vsShine)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+    <text x="26" y="14">version</text>
+    <text x="74" y="14">R327</text>
+  </g>
+</svg>
